@@ -1,0 +1,1075 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+  <meta name="theme-color" content="#0A0A0A">
+  <meta name="description" content="Намет туристичний 4-6 місний з кухнею-шатром. Водостійкість 3000/3000 мм. Дві зони: спальня + кухня-тамбур. Замовляй зі знижкою -37%!">
+  <meta property="og:title" content="Намет-резиденція 4-6 місць з кухнею-шатром | ТурСнаряга">
+  <meta property="og:description" content="Дві зони в одному наметі: спальня для всієї сім'ї + повноцінна кухня-тамбур. Водостійкість 3000 мм. Сьогодні зі знижкою -37%!">
+  <meta property="og:image" content="photo1.png">
+  <meta property="og:type" content="website">
+  <title>Намет 4-6 місць з кухнею-шатром | ТурСнаряга</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏕</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --black:   #0A0A0A;
+      --card:    #141414;
+      --card2:   #1C1C1C;
+      --border:  rgba(255,255,255,0.08);
+      --border2: rgba(255,255,255,0.14);
+      --white:   #FFFFFF;
+      --accent:  #D4933A;
+      --accent-dark: #b87a28;
+      --grey:    #888888;
+      --grey2:   #555555;
+      --red:     #E53935;
+      --radius:  14px;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 16px; line-height: 1.5;
+      color: var(--white); background: var(--black);
+      max-width: 480px; margin: 0 auto;
+      overflow-x: hidden; padding-bottom: 80px;
+    }
+
+    /* ══════════════════════════════
+       KEYFRAME ANIMATIONS
+    ══════════════════════════════ */
+    @keyframes kenBurns {
+      0%   { transform: scale(1.0) translate(0,0); }
+      33%  { transform: scale(1.08) translate(-1.5%, 0.5%); }
+      66%  { transform: scale(1.04) translate(1%, -0.5%); }
+      100% { transform: scale(1.0) translate(0,0); }
+    }
+    @keyframes shimmerBtn {
+      0%   { transform: translateX(-100%) skewX(-20deg); opacity:0; }
+      10%  { opacity: 1; }
+      90%  { opacity: 1; }
+      100% { transform: translateX(320%) skewX(-20deg); opacity:0; }
+    }
+    @keyframes pulseBadge {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(229,57,53,0.5); }
+      50%       { box-shadow: 0 0 0 10px rgba(229,57,53,0); }
+    }
+    @keyframes pulseWhite {
+      0%, 100% { box-shadow: 0 6px 24px rgba(212,147,58,0.25); }
+      50%       { box-shadow: 0 8px 36px rgba(212,147,58,0.45); }
+    }
+    @keyframes floatY {
+      0%, 100% { transform: translateY(0); }
+      50%       { transform: translateY(-6px); }
+    }
+    @keyframes priceReveal {
+      0%   { opacity:0; transform: scale(0.75) translateY(10px); }
+      65%  { transform: scale(1.06) translateY(-2px); }
+      100% { opacity:1; transform: scale(1) translateY(0); }
+    }
+    @keyframes fadeUp {
+      from { opacity:0; transform:translateY(28px); }
+      to   { opacity:1; transform:translateY(0); }
+    }
+    @keyframes fadeIn {
+      from { opacity:0; } to { opacity:1; }
+    }
+    @keyframes drawLine {
+      from { width:0; } to { width:52px; }
+    }
+    @keyframes timerPulse {
+      0%, 100% { opacity:1; } 50% { opacity:0.6; }
+    }
+    @keyframes stickyBounce {
+      0%   { transform: translateX(-50%) translateY(0) scale(1); }
+      30%  { transform: translateX(-50%) translateY(-6px) scale(1.02); }
+      65%  { transform: translateX(-50%) translateY(-2px) scale(1.01); }
+      100% { transform: translateX(-50%) translateY(0) scale(1); }
+    }
+    @keyframes rainReveal {
+      from { opacity:0; transform:scale(1.06); }
+      to   { opacity:1; transform:scale(1); }
+    }
+
+    /* ══════════════════════════════
+       SCROLL FADE-IN
+    ══════════════════════════════ */
+    .fade-in {
+      opacity:0; transform:translateY(26px);
+      transition: opacity .6s ease, transform .6s ease;
+    }
+    .fade-in.visible { opacity:1; transform:translateY(0); }
+
+    /* ══════════════════════════════
+       TYPOGRAPHY
+    ══════════════════════════════ */
+    h1 { font-size:28px; font-weight:800; line-height:1.2; color:var(--white); }
+    h2 {
+      font-size:22px; font-weight:700; line-height:1.25; color:var(--white);
+      position:relative; padding-bottom:14px; margin-bottom:20px;
+    }
+    h2::after {
+      content:''; position:absolute; bottom:0; left:0;
+      height:2px; width:0;
+      background:linear-gradient(90deg, var(--white), rgba(255,255,255,0.2));
+      border-radius:2px;
+    }
+    h2.line-anim::after { animation: drawLine .6s ease .2s forwards; }
+    h3 { font-size:18px; font-weight:700; color:var(--white); }
+    p  { font-size:16px; line-height:1.5; }
+
+    /* ══════════════════════════════
+       HEADER
+    ══════════════════════════════ */
+    .site-header {
+      background: rgba(10,10,10,0.92);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border);
+      padding:14px 16px;
+      display:flex; align-items:center; justify-content:space-between;
+      position:sticky; top:0; z-index:100;
+    }
+    .logo { font-size:20px; font-weight:800; color:#fff; letter-spacing:-.5px; }
+    .logo span { color:rgba(255,255,255,0.45); }
+    .header-badge {
+      background: rgba(255,255,255,0.08);
+      border: 1px solid var(--border2);
+      color: var(--white);
+      font-size:11px; font-weight:700; padding:4px 12px;
+      border-radius:20px; text-transform:uppercase; letter-spacing:.5px;
+    }
+
+    /* ══════════════════════════════
+       HERO
+    ══════════════════════════════ */
+    .hero { padding:20px 16px 24px; background:var(--black); }
+
+    .hero-badges {
+      display:flex; gap:8px; margin-bottom:14px; flex-wrap:wrap;
+      animation: fadeIn .5s ease both;
+    }
+    .badge { font-size:11px; font-weight:700; padding:4px 12px; border-radius:20px; text-transform:uppercase; letter-spacing:.3px; }
+    .badge-white  { background:var(--white); color:var(--black); }
+    .badge-outline { background:transparent; color:var(--white); border:1px solid var(--border2); }
+    .badge-red { background:var(--red); color:#fff; }
+
+    .hero-img-wrap {
+      border-radius:var(--radius); overflow:hidden;
+      margin-bottom:18px;
+      box-shadow:0 20px 60px rgba(0,0,0,0.6);
+      position:relative;
+      animation: fadeUp .7s ease .1s both;
+    }
+    .hero-img-wrap img {
+      width:100%; aspect-ratio:1/1; display:block; object-fit:cover; object-position:center bottom;
+      background:#111;
+      animation: kenBurns 18s ease-in-out infinite;
+      transform-origin:center center;
+    }
+    .hero-img-wrap::after {
+      content:''; position:absolute; inset:0;
+      background:linear-gradient(to bottom, transparent 50%, rgba(0,0,0,0.55) 100%);
+      pointer-events:none;
+    }
+
+    .hero h1  { margin-bottom:12px; animation: fadeUp .7s ease .3s both; }
+    .hero-sub { color:var(--grey); font-size:15px; margin-bottom:18px; animation: fadeUp .7s ease .4s both; }
+
+    .price-block {
+      display:flex; align-items:center; gap:10px; margin-bottom:12px; flex-wrap:wrap;
+      animation: priceReveal .75s cubic-bezier(.34,1.56,.64,1) .5s both;
+    }
+    .price-old { font-size:18px; color:var(--grey2); text-decoration:line-through; font-weight:600; }
+    .price-new { font-size:34px; font-weight:800; color:var(--white); line-height:1; }
+    .price-discount {
+      background:var(--accent); color:var(--white);
+      font-size:14px; font-weight:800; padding:4px 10px; border-radius:8px;
+    }
+
+    .stock-badge {
+      background: rgba(229,57,53,0.12);
+      border: 1px solid rgba(229,57,53,0.35);
+      color: #ff6b6b; font-size:14px; font-weight:700;
+      padding:9px 14px; border-radius:10px; margin-bottom:14px;
+      display:inline-flex; align-items:center; gap:6px;
+      animation: pulseBadge 2s ease infinite, fadeUp .7s ease .6s both;
+    }
+
+    /* CTA buttons */
+    .btn-main {
+      display:block; width:100%; background:var(--accent); color:var(--white);
+      font-family:'Montserrat',sans-serif; font-size:18px; font-weight:800;
+      text-align:center; padding:17px 16px; border-radius:var(--radius);
+      border:none; cursor:pointer; text-decoration:none; min-height:56px;
+      position:relative; overflow:hidden;
+      transition:background .2s, transform .12s;
+      letter-spacing:.3px;
+      animation: fadeUp .7s ease .7s both, pulseWhite 3s ease 2.5s infinite;
+    }
+    .btn-main::after {
+      content:''; position:absolute; top:0; left:0;
+      width:35%; height:100%;
+      background:linear-gradient(90deg,transparent,rgba(255,255,255,.2),transparent);
+      transform:translateX(-100%) skewX(-20deg);
+      animation: shimmerBtn 3.5s ease-in-out 2s infinite;
+    }
+    .btn-main:active { background:var(--accent-dark); transform:scale(.97); }
+
+    .hero-trust {
+      display:flex; gap:10px; margin-top:10px;
+      font-size:12px; color:var(--grey); flex-wrap:wrap;
+      animation: fadeUp .7s ease .8s both;
+    }
+    .hero-trust span { display:flex; align-items:center; gap:4px; }
+
+    .timer-wrap {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius:var(--radius);
+      padding:13px 16px; margin-top:16px;
+      display:flex; align-items:center; justify-content:space-between;
+      animation: fadeUp .7s ease .9s both;
+    }
+    .timer-label { color:var(--grey); font-size:13px; font-weight:600; }
+    .timer-digits {
+      color:var(--white); font-size:24px; font-weight:800;
+      letter-spacing:3px; font-variant-numeric:tabular-nums;
+      animation: timerPulse 1s ease infinite;
+    }
+
+    /* ══════════════════════════════
+       TRUST STRIP
+    ══════════════════════════════ */
+    .trust-strip {
+      background:var(--card);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding:16px;
+      display:flex; justify-content:space-around; gap:6px;
+    }
+    .trust-item { display:flex; flex-direction:column; align-items:center; gap:5px; text-align:center; flex:1; }
+    .trust-icon { font-size:24px; }
+    .trust-label { font-size:11px; font-weight:600; color:var(--grey); line-height:1.3; }
+
+    /* ══════════════════════════════
+       SECTIONS
+    ══════════════════════════════ */
+    .section { padding:32px 16px; }
+    .section-alt { background:var(--card); border-top:1px solid var(--border); border-bottom:1px solid var(--border); }
+
+    /* ══════════════════════════════
+       FOR WHO
+    ══════════════════════════════ */
+    .for-who-list { list-style:none; display:flex; flex-direction:column; gap:10px; }
+    .for-who-list li {
+      display:flex; align-items:flex-start; gap:12px;
+      background:var(--card2);
+      border: 1px solid var(--border);
+      border-radius:var(--radius);
+      padding:14px; font-size:15px; font-weight:600;
+      border-left:2px solid rgba(255,255,255,0.3);
+      opacity:0; transform:translateX(-18px);
+      transition:opacity .5s ease, transform .5s ease;
+    }
+    .for-who-list.stagger-visible li { opacity:1; transform:translateX(0); }
+    .for-who-list.stagger-visible li:nth-child(1) { transition-delay:.0s; }
+    .for-who-list.stagger-visible li:nth-child(2) { transition-delay:.1s; }
+    .for-who-list.stagger-visible li:nth-child(3) { transition-delay:.2s; }
+    .for-who-list.stagger-visible li:nth-child(4) { transition-delay:.3s; }
+    .for-who-list li .emoji { font-size:24px; flex-shrink:0; }
+
+    /* ══════════════════════════════
+       UTP CARDS
+    ══════════════════════════════ */
+    .utp-grid { display:flex; flex-direction:column; gap:12px; }
+    .utp-card {
+      background:var(--card2);
+      border: 1px solid var(--border);
+      border-radius:var(--radius);
+      padding:16px;
+      opacity:0; transform:translateY(18px);
+      transition:opacity .5s ease, transform .5s ease;
+    }
+    .utp-grid.stagger-visible .utp-card { opacity:1; transform:translateY(0); }
+    .utp-grid.stagger-visible .utp-card:nth-child(1) { transition-delay:.0s; }
+    .utp-grid.stagger-visible .utp-card:nth-child(2) { transition-delay:.1s; }
+    .utp-grid.stagger-visible .utp-card:nth-child(3) { transition-delay:.2s; }
+    .utp-grid.stagger-visible .utp-card:nth-child(4) { transition-delay:.3s; }
+    .utp-grid.stagger-visible .utp-card:nth-child(5) { transition-delay:.4s; }
+    .utp-card-icon { font-size:28px; margin-bottom:8px; }
+    .utp-card h3 { font-size:15px; margin-bottom:5px; color:var(--white); }
+    .utp-card p  { font-size:13px; color:var(--grey); line-height:1.45; }
+
+    /* ══════════════════════════════
+       RAIN SECTION
+    ══════════════════════════════ */
+    .rain-section { position:relative; overflow:hidden; }
+    .rain-img-wrap { position:relative; width:100%; height:270px; overflow:hidden; }
+    .rain-img-wrap img {
+      width:100%; height:100%; object-fit:cover; display:block;
+      filter:brightness(.45);
+      transform:scale(1.06);
+      transition:transform .9s ease;
+    }
+    .rain-section.visible .rain-img-wrap img { transform:scale(1); }
+    .rain-overlay {
+      position:absolute; inset:0;
+      display:flex; flex-direction:column; align-items:center; justify-content:center;
+      padding:24px 20px;
+      background:linear-gradient(135deg, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.2) 100%);
+    }
+    .rain-headline {
+      color:rgba(255,255,255,0.6); font-size:11px; font-weight:700;
+      text-transform:uppercase; letter-spacing:3px; margin-bottom:18px;
+    }
+    .rain-stats { display:flex; align-items:center; gap:24px; margin-bottom:18px; }
+    .rain-stat  { text-align:center; }
+    .rain-num  { display:block; color:var(--white); font-size:46px; font-weight:800; line-height:1; }
+    .rain-unit { display:block; color:rgba(255,255,255,.75); font-size:13px; font-weight:600; margin-top:2px; }
+    .rain-desc { display:block; color:rgba(255,255,255,.45); font-size:11px; margin-top:3px; }
+    .rain-divider { width:1px; height:64px; background:rgba(255,255,255,.2); }
+    .rain-tagline { color:#fff; font-size:17px; font-weight:700; text-align:center; }
+
+    /* ══════════════════════════════
+       GALLERY
+    ══════════════════════════════ */
+    .gallery-section { padding:32px 0 16px; }
+    .gallery-section > h2 { padding-left:16px; padding-right:16px; }
+
+    .gallery {
+      display:flex; overflow-x:auto; gap:12px;
+      scroll-snap-type:x mandatory;
+      -webkit-overflow-scrolling:touch; scrollbar-width:none;
+      padding:4px 16px 12px;
+      align-items:flex-start;
+    }
+    .gallery::-webkit-scrollbar { display:none; }
+
+    .gallery-item {
+      scroll-snap-align:start;
+      min-width:calc(100% - 32px); flex-shrink:0;
+      align-self:flex-start;
+      border-radius:var(--radius); overflow:hidden;
+      border: 1px solid var(--border);
+      position:relative;
+      height:500px; max-height:500px;
+      background:#111;
+    }
+    .gallery-item img {
+      width:100%; height:100%; max-height:500px;
+      object-fit:contain; display:block;
+    }
+    .gallery-caption {
+      position:absolute; bottom:0; left:0; right:0;
+      background:linear-gradient(transparent, rgba(0,0,0,.85));
+      color:#fff; font-size:13px; font-weight:700;
+      padding:32px 14px 12px; letter-spacing:.3px;
+    }
+
+    .gallery-dots { display:flex; justify-content:center; gap:6px; padding:8px 16px 0; }
+    .dot { width:6px; height:6px; border-radius:50%; background:var(--grey2); transition:background .3s, width .3s; }
+    .dot.active { background:var(--accent); width:20px; border-radius:3px; }
+
+    /* ══════════════════════════════
+       ZONES
+    ══════════════════════════════ */
+    .zones-grid { display:flex; flex-direction:column; gap:14px; }
+    .zone-card {
+      border-radius:var(--radius); padding:20px;
+      border: 1px solid var(--border);
+      opacity:0; transform:translateY(18px);
+      transition:opacity .6s ease, transform .6s ease;
+    }
+    .zones-grid.stagger-visible .zone-card:nth-child(1) { opacity:1; transform:translateY(0); transition-delay:.05s; }
+    .zones-grid.stagger-visible .zone-card:nth-child(2) { opacity:1; transform:translateY(0); transition-delay:.2s; }
+    .zone-card.sleep   { background: linear-gradient(135deg, #141414, #1a1f1a); }
+    .zone-card.kitchen { background: linear-gradient(135deg, #141414, #1f1d14); }
+    .zone-icon { font-size:36px; margin-bottom:10px; }
+    .zone-card h3 { font-size:18px; margin-bottom:10px; color:var(--white); }
+    .zone-list { list-style:none; display:flex; flex-direction:column; gap:7px; }
+    .zone-list li { font-size:14px; display:flex; align-items:flex-start; gap:8px; color:var(--grey); }
+    .zone-list li::before { content:"—"; color:rgba(255,255,255,0.4); font-weight:800; flex-shrink:0; margin-top:1px; }
+
+    /* ══════════════════════════════
+       SPECS TABLE
+    ══════════════════════════════ */
+    .specs-table { width:100%; border-collapse:collapse; border-radius:var(--radius); overflow:hidden; border:1px solid var(--border); }
+    .specs-table tr { opacity:0; transform:translateX(14px); transition:opacity .4s ease, transform .4s ease; }
+    .specs-table.stagger-visible tr { opacity:1; transform:translateX(0); }
+    .specs-table.stagger-visible tr:nth-child(1)  { transition-delay:.02s; }
+    .specs-table.stagger-visible tr:nth-child(2)  { transition-delay:.07s; }
+    .specs-table.stagger-visible tr:nth-child(3)  { transition-delay:.12s; }
+    .specs-table.stagger-visible tr:nth-child(4)  { transition-delay:.17s; }
+    .specs-table.stagger-visible tr:nth-child(5)  { transition-delay:.22s; }
+    .specs-table.stagger-visible tr:nth-child(6)  { transition-delay:.27s; }
+    .specs-table.stagger-visible tr:nth-child(7)  { transition-delay:.32s; }
+    .specs-table.stagger-visible tr:nth-child(8)  { transition-delay:.37s; }
+    .specs-table.stagger-visible tr:nth-child(9)  { transition-delay:.42s; }
+    .specs-table.stagger-visible tr:nth-child(10) { transition-delay:.47s; }
+    .specs-table tr:nth-child(even) { background:var(--card2); }
+    .specs-table tr:nth-child(odd)  { background:var(--card); }
+    .specs-table td { padding:12px 14px; font-size:14px; border-bottom:1px solid var(--border); }
+    .specs-table td:first-child { color:var(--grey); font-weight:500; width:50%; }
+    .specs-table td:last-child  { font-weight:700; color:var(--white); }
+
+    /* ══════════════════════════════
+       COMPARE
+    ══════════════════════════════ */
+    .compare-grid { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+    .compare-col {
+      border-radius:var(--radius); padding:14px;
+      opacity:0; transition:opacity .6s ease, transform .6s ease;
+    }
+    .compare-col.bad  { background:#1a1010; border:1px solid rgba(229,57,53,0.25); transform:translateX(-18px); }
+    .compare-col.good { background:#101a10; border:1px solid rgba(255,255,255,0.15); transform:translateX(18px); }
+    .compare-grid.stagger-visible .compare-col { opacity:1; transform:translateX(0); }
+    .compare-grid.stagger-visible .compare-col.bad  { transition-delay:.05s; }
+    .compare-grid.stagger-visible .compare-col.good { transition-delay:.18s; }
+    .compare-col h3 { font-size:13px; margin-bottom:10px; padding-bottom:8px; border-bottom:1px solid rgba(255,255,255,0.07); }
+    .compare-col.bad  h3 { color:#ff6b6b; }
+    .compare-col.good h3 { color:var(--white); }
+    .compare-list { list-style:none; display:flex; flex-direction:column; gap:7px; }
+    .compare-list li { font-size:12px; line-height:1.4; display:flex; gap:5px; color:var(--grey); }
+    .compare-list li span { flex-shrink:0; }
+
+    /* ══════════════════════════════
+       REVIEWS
+    ══════════════════════════════ */
+    .reviews-list { display:flex; flex-direction:column; gap:14px; }
+    .review-card {
+      background:var(--card2);
+      border: 1px solid var(--border);
+      border-radius:var(--radius);
+      padding:16px;
+      opacity:0; transform:translateY(16px);
+      transition:opacity .5s ease, transform .5s ease;
+    }
+    .reviews-list.stagger-visible .review-card { opacity:1; transform:translateY(0); }
+    .reviews-list.stagger-visible .review-card:nth-child(1) { transition-delay:.0s; }
+    .reviews-list.stagger-visible .review-card:nth-child(2) { transition-delay:.12s; }
+    .reviews-list.stagger-visible .review-card:nth-child(3) { transition-delay:.24s; }
+    .review-stars  { color:#FFD700; font-size:16px; margin-bottom:6px; }
+    .review-author { font-weight:700; font-size:15px; color:var(--white); margin-bottom:6px; }
+    .review-text   { font-size:14px; color:var(--grey); line-height:1.5; font-style:italic; }
+
+    /* ══════════════════════════════
+       SETUP PHOTO
+    ══════════════════════════════ */
+    .setup-photo-wrap {
+      border-radius:var(--radius); overflow:hidden;
+      border:1px solid var(--border);
+      margin-bottom:20px;
+      position:relative;
+    }
+    .setup-photo-wrap img {
+      width:100%; height:210px; object-fit:cover; display:block;
+      filter:brightness(.7);
+      background:#111;
+    }
+    .setup-photo-caption {
+      position:absolute; bottom:0; left:0; right:0;
+      background:linear-gradient(transparent, rgba(0,0,0,.9));
+      color:#fff; padding:30px 14px 12px;
+      font-size:13px; font-weight:700; letter-spacing:.3px;
+    }
+
+    /* ══════════════════════════════
+       HOW TO ORDER — steps
+    ══════════════════════════════ */
+    .steps { display:flex; flex-direction:column; gap:12px; }
+    .step {
+      display:flex; align-items:flex-start; gap:14px;
+      background:var(--card2);
+      border: 1px solid var(--border);
+      border-radius:var(--radius);
+      padding:16px;
+      opacity:0; transform:translateX(-18px);
+      transition:opacity .5s ease, transform .5s ease;
+    }
+    .steps.stagger-visible .step { opacity:1; transform:translateX(0); }
+    .steps.stagger-visible .step:nth-child(1) { transition-delay:.05s; }
+    .steps.stagger-visible .step:nth-child(2) { transition-delay:.15s; }
+    .steps.stagger-visible .step:nth-child(3) { transition-delay:.25s; }
+    .step-num {
+      background:var(--accent); color:var(--white);
+      font-size:18px; font-weight:800;
+      width:42px; height:42px; border-radius:50%;
+      display:flex; align-items:center; justify-content:center; flex-shrink:0;
+    }
+    .step-icon { font-size:22px; margin-bottom:2px; }
+    .step-text  { font-size:15px; font-weight:600; color:var(--white); line-height:1.4; }
+
+    /* ══════════════════════════════
+       FAQ
+    ══════════════════════════════ */
+    .faq-list { display:flex; flex-direction:column; gap:8px; }
+    .faq-item {
+      background:var(--card2);
+      border: 1px solid var(--border);
+      border-radius:var(--radius);
+      overflow:hidden;
+      transition:border-color .2s;
+    }
+    .faq-item.open { border-color:var(--border2); }
+    .faq-question {
+      width:100%; background:none; border:none; padding:16px;
+      font-family:'Montserrat',sans-serif; font-size:15px; font-weight:600; color:var(--white);
+      text-align:left; cursor:pointer;
+      display:flex; justify-content:space-between; align-items:center;
+      gap:10px; min-height:56px;
+    }
+    .faq-arrow { flex-shrink:0; transition:transform .3s; color:var(--grey); font-size:18px; }
+    .faq-item.open .faq-arrow { transform:rotate(180deg); color:var(--white); }
+    .faq-answer {
+      max-height:0; overflow:hidden;
+      transition:max-height .35s ease, padding .25s;
+      padding:0 16px; font-size:14px; color:var(--grey); line-height:1.6;
+    }
+    .faq-item.open .faq-answer { max-height:200px; padding:0 16px 16px; }
+
+    /* ══════════════════════════════
+       ORDER FORM
+    ══════════════════════════════ */
+    .order-section {
+      background:var(--card);
+      border-top:1px solid var(--border);
+      padding:32px 16px;
+    }
+    .order-section h2 { color:var(--white); }
+    .order-section h2::after { background:rgba(255,255,255,.25); }
+    .order-sub { color:var(--grey); font-size:15px; margin-bottom:14px; }
+    .order-stock {
+      display:inline-flex; align-items:center; gap:6px;
+      background:rgba(229,57,53,0.1);
+      border:1px solid rgba(229,57,53,0.3);
+      color:#ff6b6b;
+      font-size:14px; font-weight:700; padding:8px 14px;
+      border-radius:10px; margin-bottom:20px;
+    }
+    .form-group { margin-bottom:14px; }
+    .form-group label { display:block; color:rgba(255,255,255,.6); font-size:13px; font-weight:600; margin-bottom:6px; }
+    .form-group input {
+      width:100%;
+      background:rgba(255,255,255,.06);
+      border:1px solid var(--border2);
+      border-radius:10px;
+      padding:14px 16px;
+      font-family:'Montserrat',sans-serif; font-size:16px; color:var(--white);
+      outline:none; min-height:52px;
+      transition:border-color .2s, box-shadow .2s;
+    }
+    .form-group input::placeholder { color:var(--grey2); }
+    .form-group input:focus { border-color:rgba(255,255,255,0.4); box-shadow:0 0 0 3px rgba(255,255,255,.06); }
+    .form-group input.error { border-color:rgba(229,57,53,0.6); background:rgba(229,57,53,.05); }
+    .field-error { color:#ff6b6b; font-size:12px; margin-top:4px; display:none; }
+    .field-error.show { display:block; }
+
+    .btn-order {
+      display:block; width:100%; background:var(--accent); color:var(--white);
+      font-family:'Montserrat',sans-serif; font-size:18px; font-weight:800;
+      text-align:center; padding:18px; border-radius:var(--radius);
+      border:none; cursor:pointer; min-height:56px;
+      position:relative; overflow:hidden;
+      transition:background .2s, transform .12s; margin-top:4px;
+    }
+    .btn-order::after {
+      content:''; position:absolute; top:0; left:0;
+      width:35%; height:100%;
+      background:linear-gradient(90deg,transparent,rgba(255,255,255,.2),transparent);
+      transform:translateX(-100%) skewX(-20deg);
+      animation: shimmerBtn 3.5s ease-in-out 3s infinite;
+    }
+    .btn-order:active { background:var(--accent-dark); transform:scale(.98); }
+    .form-privacy { text-align:center; color:var(--grey2); font-size:12px; margin-top:12px; line-height:1.4; }
+
+    .form-success { display:none; text-align:center; padding:24px 0; }
+    .form-success.show { display:block; }
+    .success-icon { font-size:56px; display:block; margin-bottom:14px; animation: floatY 3s ease infinite; }
+    .form-success h3 { color:var(--white); font-size:20px; margin-bottom:8px; }
+    .form-success p  { color:var(--grey); font-size:15px; }
+
+    /* ══════════════════════════════
+       FOOTER
+    ══════════════════════════════ */
+    footer {
+      background:var(--card);
+      border-top:1px solid var(--border);
+      color:var(--grey); padding:24px 16px; text-align:center;
+    }
+    .footer-logo { font-size:20px; font-weight:800; color:#fff; margin-bottom:12px; }
+    .footer-logo span { color:var(--grey2); }
+    .footer-contacts { display:flex; flex-direction:column; gap:6px; margin-bottom:14px; }
+    .footer-contacts a { color:rgba(255,255,255,.7); text-decoration:none; font-size:15px; font-weight:600; }
+    .footer-info { font-size:12px; color:var(--grey2); line-height:1.7; }
+
+    /* ══════════════════════════════
+       STICKY BUTTON
+    ══════════════════════════════ */
+    .sticky-btn {
+      position:fixed; bottom:0; left:50%;
+      transform:translateX(-50%) translateY(100%);
+      width:100%; max-width:480px;
+      background:var(--accent); color:var(--white);
+      font-family:'Montserrat',sans-serif; font-size:17px; font-weight:800;
+      border:none; padding:18px 16px; text-align:center; cursor:pointer;
+      z-index:200; min-height:56px; overflow:hidden;
+      box-shadow:0 -4px 32px rgba(212,147,58,.3);
+      transition:transform .35s cubic-bezier(.34,1.56,.64,1);
+    }
+    .sticky-btn::after {
+      content:''; position:absolute; top:0; left:0;
+      width:35%; height:100%;
+      background:linear-gradient(90deg,transparent,rgba(255,255,255,.2),transparent);
+      transform:translateX(-100%) skewX(-20deg);
+      animation: shimmerBtn 4s ease-in-out 4s infinite;
+    }
+    .sticky-btn.show  { transform:translateX(-50%) translateY(0); }
+    .sticky-btn.bounce { animation:stickyBounce .6s ease; }
+    .sticky-btn:active { background:var(--accent-dark); }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="logo">Тур<span>Снаряга</span></div>
+    <div class="header-badge">Хіт продажів</div>
+  </header>
+
+  <!-- ══ HERO ══ -->
+  <section class="hero">
+    <div class="hero-badges">
+      <span class="badge badge-white">Хіт продажів</span>
+      <span class="badge badge-red">-37%</span>
+      <span class="badge badge-outline">Акція</span>
+    </div>
+
+    <div class="hero-img-wrap">
+      <img src="photo1.png" alt="Сім'я відпочиває біля намету на озері" loading="eager"
+           onerror="this.style.display='none'">
+    </div>
+
+    <h1>Намет-резиденція 4-6 місць з окремою кухнею-шатром — сухо навіть під зливою 3000 мм</h1>
+    <p class="hero-sub">Дві зони в одному наметі: спальня для всієї сім'ї + повноцінна кухня-тамбур. Водостійкість як у професійного спорядження.</p>
+
+    <div class="price-block">
+      <span class="price-old">4 290 грн</span>
+      <span class="price-new">2 690 грн</span>
+      <span class="price-discount">-37%</span>
+    </div>
+
+    <div class="stock-badge">🔥 Залишилось 7 шт за акцією</div>
+
+    <a href="#order" class="btn-main">Замовити зі знижкою</a>
+
+    <div class="hero-trust">
+      <span>✓ Безкоштовна доставка від 2000 грн</span>
+      <span>✓ Оплата при отриманні</span>
+    </div>
+
+    <div class="timer-wrap">
+      <span class="timer-label">До кінця акції:</span>
+      <span class="timer-digits" id="timer">23:59:59</span>
+    </div>
+  </section>
+
+  <!-- TRUST STRIP -->
+  <div class="trust-strip fade-in">
+    <div class="trust-item"><span class="trust-icon">🛡</span><span class="trust-label">Гарантія якості</span></div>
+    <div class="trust-item"><span class="trust-icon">↩</span><span class="trust-label">Повернення 14 днів</span></div>
+    <div class="trust-item"><span class="trust-icon">💳</span><span class="trust-label">Оплата при отриманні</span></div>
+  </div>
+
+  <!-- ══ FOR WHO ══ -->
+  <section class="section fade-in">
+    <h2>Цей намет створений для тих, хто:</h2>
+    <ul class="for-who-list">
+      <li><span class="emoji">🏕</span> Їздить на природу сім'єю з дітьми</li>
+      <li><span class="emoji">🎣</span> Ходить на риболовлю або в похід на кілька днів</li>
+      <li><span class="emoji">☔</span> Не хоче залежати від погоди</li>
+      <li><span class="emoji">👨‍👩‍👧‍👦</span> Втомився тулитися в маленькому наметі</li>
+    </ul>
+  </section>
+
+  <!-- ══ UTP ══ -->
+  <section class="section section-alt fade-in">
+    <h2>Чому саме цей намет</h2>
+    <div class="utp-grid">
+      <div class="utp-card">
+        <div class="utp-card-icon">🏠</div>
+        <h3>2-в-1: спальня + кухня-шатер</h3>
+        <p>Не треба окремо купувати тамбур. Готуйте їжу в дощ, сидіть компанією за столом усередині</p>
+      </div>
+      <div class="utp-card">
+        <div class="utp-card-icon">💧</div>
+        <h3>Водостійкість 3000/3000 мм</h3>
+        <p>Тент і дно витримують зливу. Посилене дно OXFORD 210D не промокає від вологої землі</p>
+      </div>
+      <div class="utp-card">
+        <div class="utp-card-icon">🌬</div>
+        <h3>Юбка по периметру</h3>
+        <p>Блокує вітер, комах і затікання знизу. Тепло навіть восени</p>
+      </div>
+      <div class="utp-card">
+        <div class="utp-card-icon">🦟</div>
+        <h3>Москітна сітка на всіх входах</h3>
+        <p>Жодного комара всередині — вентиляція при цьому працює</p>
+      </div>
+      <div class="utp-card">
+        <div class="utp-card-icon">👨‍👩‍👧‍👦</div>
+        <h3>Місце для 4-6 осіб + речі</h3>
+        <p>Спальня 220×250 см, загальна довжина 470 см. Вистачить на сім'ю або компанію</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ RAIN SECTION ══ -->
+  <div class="rain-section fade-in">
+    <div class="rain-img-wrap">
+      <img src="photo6.png" alt="Намет під зливою — водостійкість 3000 мм" loading="lazy"
+           onerror="this.parentElement.style.background='#111';this.style.display='none'">
+      <div class="rain-overlay">
+        <p class="rain-headline">Перевірено зливою</p>
+        <div class="rain-stats">
+          <div class="rain-stat">
+            <span class="rain-num">3000</span>
+            <span class="rain-unit">мм в.ст.</span>
+            <span class="rain-desc">Водостійкість тенту</span>
+          </div>
+          <div class="rain-divider"></div>
+          <div class="rain-stat">
+            <span class="rain-num">3000</span>
+            <span class="rain-unit">мм в.ст.</span>
+            <span class="rain-desc">Водостійкість дна</span>
+          </div>
+        </div>
+        <p class="rain-tagline">Тримає зливу. Вас — сухими.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══ GALLERY ══ -->
+  <section class="gallery-section fade-in">
+    <h2 style="padding-left:16px;padding-right:16px">Фото намету</h2>
+    <div class="gallery" id="gallery">
+      <div class="gallery-item">
+        <img src="photo8.png" alt="Намет на природі — загальний вигляд" loading="lazy">
+        <div class="gallery-caption">Загальний вигляд</div>
+      </div>
+      <div class="gallery-item">
+        <img src="photo2.png" alt="Спальня зсередини" loading="lazy">
+        <div class="gallery-caption">Спальня зсередини</div>
+      </div>
+      <div class="gallery-item">
+        <img src="photo3.png" alt="Кухня-шатер з плиткою та столом" loading="lazy">
+        <div class="gallery-caption">Кухня-шатер</div>
+      </div>
+      <div class="gallery-item">
+        <img src="photo4.png" alt="Намет у складеному вигляді в чохлі" loading="lazy">
+        <div class="gallery-caption">В складеному вигляді</div>
+      </div>
+      <div class="gallery-item">
+        <img src="photo5.png" alt="Москітна сітка з замком YKK" loading="lazy">
+        <div class="gallery-caption">Москітна сітка</div>
+      </div>
+    </div>
+    <div class="gallery-dots" id="galleryDots">
+      <span class="dot active"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+    </div>
+    <p style="font-size:13px;color:#555;margin-top:8px;text-align:center;padding:0 16px">Проведіть пальцем вліво/вправо для перегляду</p>
+  </section>
+
+  <!-- ══ ZONES ══ -->
+  <section class="section section-alt fade-in">
+    <h2>Дві зони комфорту в одному наметі</h2>
+    <div class="zones-grid">
+      <div class="zone-card sleep">
+        <div class="zone-icon">🛏</div>
+        <h3>Спальна зона</h3>
+        <ul class="zone-list">
+          <li>220 × 250 см — спить 4-6 людей</li>
+          <li>Внутрішня палатка з москітною сіткою</li>
+          <li>Висота 160 см — можна сидіти не зігнувшись</li>
+        </ul>
+      </div>
+      <div class="zone-card kitchen">
+        <div class="zone-icon">🍳</div>
+        <h3>Кухня-шатер (тамбур)</h3>
+        <ul class="zone-list">
+          <li>250 × 250 см, висота 190 см — на повний зріст</li>
+          <li>Місце для столу, стільців, плитки</li>
+          <li>Окремий вхід з москіткою</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ SPECS ══ -->
+  <section class="section fade-in">
+    <h2>Технічні характеристики</h2>
+    <table class="specs-table">
+      <tr><td>Місткість</td><td>4-6 осіб</td></tr>
+      <tr><td>Розмір зовнішній</td><td>250×470×190 см</td></tr>
+      <tr><td>Розмір спальні</td><td>220×250×160 см</td></tr>
+      <tr><td>Водостійкість тенту</td><td>3000 мм в.ст.</td></tr>
+      <tr><td>Водостійкість дна</td><td>3000 мм в.ст.</td></tr>
+      <tr><td>Тент</td><td>Поліестер 190T PU</td></tr>
+      <tr><td>Дно</td><td>OXFORD 210D</td></tr>
+      <tr><td>Москітна сітка</td><td>Є, на всіх входах</td></tr>
+      <tr><td>Юбка</td><td>Є, по периметру</td></tr>
+      <tr><td>Чохол</td><td>В комплекті</td></tr>
+    </table>
+  </section>
+
+  <!-- ══ COMPARE ══ -->
+  <section class="section section-alt fade-in">
+    <h2>Чому не варто брати дешевий намет</h2>
+    <div class="compare-grid">
+      <div class="compare-col bad">
+        <h3>❌ Звичайний 1500 грн</h3>
+        <ul class="compare-list">
+          <li><span>💧</span> 1000 мм — промокає в дощ</li>
+          <li><span>🌧</span> Без кухні — готувати просто неба</li>
+          <li><span>🥶</span> Тонке дно — холод знизу</li>
+          <li><span>💨</span> Немає юбки — вітер задуває</li>
+        </ul>
+      </div>
+      <div class="compare-col good">
+        <h3>✅ Наш намет</h3>
+        <ul class="compare-list">
+          <li><span>💪</span> 3000 мм — витримує зливу</li>
+          <li><span>🏠</span> Кухня-шатер в комплекті</li>
+          <li><span>🔒</span> Посилене дно OXFORD</li>
+          <li><span>🌬</span> Юбка блокує вітер</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ REVIEWS ══ -->
+  <section class="section fade-in">
+    <h2>Відгуки покупців</h2>
+    <div class="reviews-list">
+      <div class="review-card">
+        <div class="review-stars">⭐⭐⭐⭐⭐</div>
+        <div class="review-author">Олександр, Київ</div>
+        <p class="review-text">"Брали на Шацькі озера сім'єю, 4 дні жили. Пройшла гроза — всередині сухо. Кухня-шатер — це кайф, вечеряли всередині в дощ."</p>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">⭐⭐⭐⭐⭐</div>
+        <div class="review-author">Марина, Львів</div>
+        <p class="review-text">"Чоловік постійно на риболовлі, купили саме через кухню. Тепер не мокне і є де посидіти компанією. Якість на рівні."</p>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">⭐⭐⭐⭐⭐</div>
+        <div class="review-author">Ігор, Одеса</div>
+        <p class="review-text">"За ці гроші — топ. Збирається за 15 хвилин удвох. Ночували вчотирьох, місця вистачає навіть з речами."</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ HOW TO ORDER ══ -->
+  <section class="section section-alt fade-in">
+    <h2>Як замовити</h2>
+    <div class="setup-photo-wrap">
+      <img src="photo7.png" alt="Двоє встановлюють намет у лісі" loading="lazy">
+      <div class="setup-photo-caption">⏱ Збирається за 15 хвилин удвох — навіть вперше</div>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <div><div class="step-icon">📝</div><div class="step-text">Залишаєте заявку на сайті</div></div>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <div><div class="step-icon">📞</div><div class="step-text">Менеджер передзвонює за 10 хвилин</div></div>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <div><div class="step-icon">📦</div><div class="step-text">Отримуєте посилку Новою Поштою за 1-2 дні</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ FAQ ══ -->
+  <section class="section fade-in">
+    <h2>Часті запитання</h2>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">Чи реально вистачає місця на 6 осіб?<span class="faq-arrow">▾</span></button>
+        <div class="faq-answer">Так. Спальна зона 220×250 см розрахована на 4-6 осіб. 4 дорослих сплять з комфортом, вчотирьох + речі — ще краще.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">Скільки часу займає встановлення?<span class="faq-arrow">▾</span></button>
+        <div class="faq-answer">15-20 хвилин удвох. Каркас із фібергласових дуг, все інтуїтивно. Після першого разу — ще швидше.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">Чи промокне намет у сильний дощ?<span class="faq-arrow">▾</span></button>
+        <div class="faq-answer">Ні. Водостійкість тенту і дна — 3000 мм. Це вище стандарту (зазвичай 1000-1500 мм). Юбка додатково блокує затікання знизу.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">Яка доставка і скільки вона коштує?<span class="faq-arrow">▾</span></button>
+        <div class="faq-answer">Нова Пошта або Укрпошта. Безкоштовно від 2000 грн. Термін — 1-2 робочих дні.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">Чи можна повернути, якщо не підійде?<span class="faq-arrow">▾</span></button>
+        <div class="faq-answer">Так, протягом 14 днів, якщо намет не використовувався. За законодавством України.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ ORDER FORM ══ -->
+  <section class="order-section fade-in" id="order">
+    <h2>Замовте намет зі знижкою 37%</h2>
+    <p class="order-sub">Акція діє до кінця тижня</p>
+    <div class="order-stock">🔥 Залишилось 7 шт</div>
+
+    <form id="orderForm" novalidate>
+      <div class="form-success" id="formSuccess">
+        <span class="success-icon">🎉</span>
+        <h3>Дякуємо за замовлення!</h3>
+        <p>Менеджер передзвонить вам протягом 10 хвилин</p>
+      </div>
+      <div id="formFields">
+        <div class="form-group">
+          <label for="name">Ваше ім'я</label>
+          <input type="text" id="name" name="name" placeholder="Введіть ваше ім'я" autocomplete="given-name">
+          <div class="field-error" id="nameError">Введіть ім'я (мінімум 2 символи)</div>
+        </div>
+        <div class="form-group">
+          <label for="phone">Номер телефону</label>
+          <input type="tel" id="phone" name="phone" placeholder="+380XX XXX XX XX" autocomplete="tel">
+          <div class="field-error" id="phoneError">Введіть коректний номер: +380XXXXXXXXX</div>
+        </div>
+        <button type="submit" class="btn-order">Замовити за 2 690 грн</button>
+        <p class="form-privacy">🔒 Ваші дані в безпеці. Передзвонимо протягом 10 хвилин</p>
+      </div>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-logo">Тур<span>Снаряга</span></div>
+    <div class="footer-contacts">
+      <a href="tel:+380670000000">+38 (067) 000-00-00</a>
+      <a href="mailto:info@tursnaryaga.ua">info@tursnaryaga.ua</a>
+    </div>
+    <p class="footer-info">
+      Доставка Новою Поштою або Укрпоштою. Безкоштовно від 2000 грн.<br>
+      Повернення 14 днів згідно із законодавством України.<br>
+      © 2024 ТурСнаряга. Усі права захищено.
+    </p>
+  </footer>
+
+  <!-- STICKY BUTTON -->
+  <button class="sticky-btn" id="stickyBtn"
+          onclick="document.getElementById('order').scrollIntoView({behavior:'smooth'})">
+    🛒 Замовити за 2 690 грн
+  </button>
+
+  <script>
+    /* ── TIMER ── */
+    (function(){
+      var key='ts_timer_black_v1', stored=localStorage.getItem(key), end;
+      if(stored){ end=parseInt(stored,10); if(end<Date.now()){ end=Date.now()+86399000; localStorage.setItem(key,end); } }
+      else{ end=Date.now()+86399000; localStorage.setItem(key,end); }
+      function pad(n){ return n<10?'0'+n:n; }
+      function tick(){
+        var d=Math.max(0,end-Date.now());
+        document.getElementById('timer').textContent=pad(Math.floor(d/3600000))+':'+pad(Math.floor((d%3600000)/60000))+':'+pad(Math.floor((d%60000)/1000));
+        if(d>0) setTimeout(tick,1000);
+      }
+      tick();
+    })();
+
+    /* ── STICKY BUTTON ── */
+    var stickyBtn=document.getElementById('stickyBtn'), shown=false;
+    window.addEventListener('scroll',function(){
+      var thr=document.documentElement.scrollHeight*0.28;
+      if(window.scrollY>thr){
+        if(!shown){ stickyBtn.classList.add('show','bounce'); shown=true; setTimeout(function(){ stickyBtn.classList.remove('bounce'); },700); }
+      } else { stickyBtn.classList.remove('show'); shown=false; }
+    },{passive:true});
+
+    /* ── INTERSECTION OBSERVER ── */
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(!e.isIntersecting) return;
+        var el=e.target;
+        el.classList.add('visible');
+        var h2=el.querySelector('h2');
+        if(h2) setTimeout(function(){ h2.classList.add('line-anim'); },100);
+        ['.for-who-list','.utp-grid','.zones-grid','.specs-table',
+         '.compare-grid','.reviews-list','.steps'].forEach(function(sel){
+          var c=el.querySelector(sel);
+          if(c) c.classList.add('stagger-visible');
+        });
+        if(el.classList.contains('rain-section')) el.classList.add('visible');
+        io.unobserve(el);
+      });
+    },{threshold:0.1});
+    document.querySelectorAll('.fade-in, .rain-section').forEach(function(el){ io.observe(el); });
+
+    /* ── GALLERY DOTS ── */
+    var gallery=document.getElementById('gallery');
+    var dots=document.querySelectorAll('#galleryDots .dot');
+    if(gallery && dots.length){
+      gallery.addEventListener('scroll',function(){
+        var itemW=gallery.querySelector('.gallery-item').offsetWidth+12;
+        var idx=Math.min(Math.round(gallery.scrollLeft/itemW), dots.length-1);
+        dots.forEach(function(d,i){ d.classList.toggle('active',i===idx); });
+      },{passive:true});
+    }
+
+    /* ── FAQ ── */
+    document.querySelectorAll('.faq-question').forEach(function(btn){
+      btn.addEventListener('click',function(){
+        var item=this.closest('.faq-item'), isOpen=item.classList.contains('open');
+        document.querySelectorAll('.faq-item').forEach(function(i){ i.classList.remove('open'); });
+        if(!isOpen) item.classList.add('open');
+        this.setAttribute('aria-expanded',!isOpen);
+      });
+    });
+
+    /* ── FORM VALIDATION ── */
+    document.getElementById('orderForm').addEventListener('submit',function(e){
+      e.preventDefault();
+      var ne=document.getElementById('name'), pe=document.getElementById('phone');
+      var nErr=document.getElementById('nameError'), pErr=document.getElementById('phoneError');
+      var ok=true;
+      [ne,pe].forEach(function(f){ f.classList.remove('error'); });
+      [nErr,pErr].forEach(function(f){ f.classList.remove('show'); });
+      if(!ne.value||ne.value.trim().length<2){ ne.classList.add('error'); nErr.classList.add('show'); ok=false; }
+      if(!/^\+380\d{9}$/.test(pe.value.replace(/\s/g,''))){ pe.classList.add('error'); pErr.classList.add('show'); ok=false; }
+      if(ok){
+        var TELEGRAM_TOKEN = '7970996036:AAEQRZISbCrRH_C1Qnnm6AQxwAFmwSHAvRw';
+        var TELEGRAM_CHAT_ID = '877385297';
+        var msg = '🏕 Нова заявка з сайту (чорна версія)!\n👤 Ім\'я: ' + ne.value.trim() + '\n📞 Телефон: ' + pe.value.trim();
+        fetch('https://api.telegram.org/bot' + TELEGRAM_TOKEN + '/sendMessage', {
+          method: 'POST',
+          headers: {'Content-Type':'application/json'},
+          body: JSON.stringify({chat_id: TELEGRAM_CHAT_ID, text: msg})
+        }).finally(function(){ window.location.href = 'thanks.html'; });
+      }
+    });
+
+    document.getElementById('phone').addEventListener('input',function(){
+      var v=this.value.replace(/[^\d+]/g,'');
+      if(v&&v[0]!=='+') v='+'+v;
+      this.value=v;
+    });
+  </script>
+</body>
+</html>
